@@ -4,25 +4,24 @@ title: About
 permalink: /about/
 comments: true
 gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - farm.jpg
+  - IMG_1440.jpeg
+  - IMG_1453.jpeg
+  - IMG_1474.jpeg
+  - IMG_1507.jpeg
+  - IMG_2467.jpeg
+  - IMG_2503.jpeg
+  - IMG_2533.jpeg
+  - IMG_2596.jpeg
+  - IMG_2697.jpeg
+  - IMG_2748.jpeg
+  - IMG_2761.jpeg
 ---
 
 <!-- markdownlint-disable MD033 -->
 
 ## Who am I?
 
-My name is Shrish Maiti, and I am the author of this page!
+My name is Shrish Maiti, and I am the author of this page! I live in a family of five, with a dad, mom, sister, and grandma. Both of my parents are Indian, but I have been born and raised in San Diego, California.
 
 <comment>
 Flags are made using Wikipedia images
@@ -40,7 +39,7 @@ Flags are made using Wikipedia images
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
-        {"flag": "0/01/Flag_of_California.svg", "greeting": "Lived here for my entire life.", "description": "California - forever"}
+        {"flag": "0/01/Flag_of_California.svg", "greeting": "Lived here for my entire life.", "description": "California - Forever"}
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
@@ -74,32 +73,36 @@ Flags are made using Wikipedia images
     }
 </script>
 
-### Interests / Hobbies
+### Interests / Hobbies  
 Top 3 Animanga's I've Seen (in no particular order except One Piece at #1)  
 
 [🏴‍☠️] One Piece  
 
   - Watched entirity of Pre-Time-Skip on Netflix
-  - Currently reading Dressrosa in the manga
+  - Currently on chapter 800 in the manga
   - Own many pieces of One Piece merchandise.  
 
 [♾️] Jujutsu Kaisen  
 
   - Watched entirity of the anime
   - Read entirity of the manga + modulo  
-  
+
 [⚽] Blue Lock  
 
   - Watched entirity of the anime
-  - Keeping up with the ongoing manga
+  - Keeping up with the ongoing manga  
 
-### Culture, Family, and Fun
+Aside from watching / reading, I also enjoy many hobbies such as video games, playing guitar, and soccer!  
 
-Everything for me, as for many others, revolves around family and faith.
+If I were to say what I'd be interested in developing for this class, I'd say something along the lines of making games with a lot of depth in them. What do I mean by this? I want to make games that aren't one-dimensional clickers or platformers. I want to make games with intricate mechanics that require active thought by the player to perform well on. Perhaps something like a pirate trading game where you need to balance multiple resources while maximizing profits on the seas!  
 
-- My mother told me that I was Danish, English. and Irish, here is my researched [family tree]({{site.baseurl}}/images/about/familytree.png)
-- My family is pretty big as I have been married twice, my 1st wife passed away.  We have had 5 kids, 4 adopted by me, 1 biological.  Plus, there are three grandkids.  My name to my grandkids is Abuilito.
-- The gallery of pics has some of my family, fun, culture and faith memories.
+
+### Travel
+
+I have travelled to many places, but a vast majority of them have been when I was too young to rememeber. So, the times I've travelled now that I'm older have been much more memorable.
+
+- Outside of my 5 person family, I have relatives living in India currently. In my trip to Kolkatta shown below, I went to both the city and a village on the outskirts of the country, which was truly a fascinating experience for a suburben dweller such as myself.
+- The gallery of photos has some of my photos from Kolkatta and the U.S. East Coast school trip I had last year.
 
 <comment>
 Gallery of Pics
