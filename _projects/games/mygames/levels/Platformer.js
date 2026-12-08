@@ -320,7 +320,7 @@ class GameLevelPlatform {
           hitbox: { widthPercentage: 0.2, heightPercentage: 0.2 },
           keypress: { up: 87, left: 65, down: 83, right: 68 },
           gravityAcceleration: 0.4,
-          jumpVelocity: 10
+          jumpVelocity: 9
         }
       },
       {

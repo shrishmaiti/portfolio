@@ -10,7 +10,7 @@ class GameLevelClicker {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Background", color: "#1f2937" }
+        data: { name: "Background", src: path + "/hacks/cookie-clicker/assets/background.jpg" }
       },
       {
         class: ClickerGame,
@@ -29,7 +29,7 @@ class GameLevelClicker {
               amount: 1
             },
             {
-              name: "Magical Cookie Cutter",
+              name: "Magic Cookie Cutter",
               src: path + "/hacks/cookie-clicker/assets/baseCookie.png",
               cost: 50,
               effect: "per-click",

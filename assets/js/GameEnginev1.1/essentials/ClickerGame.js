@@ -77,7 +77,7 @@ export default class ClickerGame extends GameObject {
   /** Target diameter in pixels: smaller when there are more of them. */
   get targetSize() {
     const space = Math.min(this.gameEnv.innerWidth, this.playHeight);
-    return space * Math.min(0.35, 0.7 / Math.sqrt(this.targets.length));
+    return space * Math.min(0.6, 0.7 / Math.sqrt(this.targets.length));
   }
 
   addPoints(amount) {
