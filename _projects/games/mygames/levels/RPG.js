@@ -12,11 +12,11 @@ class GameLevelBuilder {
     const path = gameEnv.path;
     const backgroundData = {
       name: "Alien Planet",
-      src: path + "/images/projects/gamebuilder/bg/alien_planet.jpg"
+      src: path + "/images/mygames/gamebuilder/bg/alien_planet.jpg"
     };
     const playerData = {
       id: "kirby",
-      src: path + "/images/projects/gamebuilder/sprites/kirby.png",
+      src: path + "/images/mygames/gamebuilder/sprites/kirby.png",
       SCALE_FACTOR: 6,
       STEP_FACTOR: 1000,
       ANIMATION_FPS: 8,
@@ -36,7 +36,7 @@ class GameLevelBuilder {
     const npcData1 = {
       id: "npc-1_acquainted_astronaut",
       greeting: "Kirby! Thank the stars you decided to come back to the planet Jolly for Christmas! I'm sure your mother would love a word with you.",
-      src: path + "/images/projects/gamebuilder/sprites/astro.png",
+      src: path + "/images/mygames/gamebuilder/sprites/astro.png",
       SCALE_FACTOR: 5,
       ANIMATION_FPS: 8,
       INIT_POSITION: { x: 0.15, y: 0.65 },
@@ -47,7 +47,7 @@ class GameLevelBuilder {
     const npcData2 = {
       id: "npc-2_mother_kirby",
       greeting: "Kirby!! It's been so long! Now we can all have a jolly Christmas!",
-      src: path + "/images/projects/gamebuilder/sprites/kirby.png",
+      src: path + "/images/mygames/gamebuilder/sprites/kirby.png",
       SCALE_FACTOR: 6,
       ANIMATION_FPS: 8,
       INIT_POSITION: { x: 0.85, y: 0.65 },

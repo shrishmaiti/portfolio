@@ -74,7 +74,7 @@ export default class PlayerDriver extends Player {
       return;
     }
 
-    this.updateController?.();
+    this.updateController();
     const { up, down, left, right } = this.keypress;
 
     if (this.pressedKeys[up]) {

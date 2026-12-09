@@ -14,7 +14,7 @@ class GameLevelRacing {
         class: GameEnvBackground,
         data: {
           name: "Winter Track",
-          src: path + "/images/projects/racing-game/Winter_Track.png"
+          src: path + "/images/mygames/racing-game/Winter_Track.png"
         }
       },
       {
@@ -22,7 +22,7 @@ class GameLevelRacing {
         data: {
           id: "car-1",
           name: "Blue Car",
-          src: path + "/images/projects/racing-game/Directions_blue_car.png",
+          src: path + "/images/mygames/racing-game/Directions_blue_car.png",
           SCALE_FACTOR: 10,
           STEP_FACTOR: 1100,
           heading: Math.PI / 2,
@@ -41,7 +41,7 @@ class GameLevelRacing {
         data: {
           id: "car-2",
           name: "Red Car",
-          src: path + "/images/projects/racing-game/Directions_red_car.png",
+          src: path + "/images/mygames/racing-game/Directions_red_car.png",
           SCALE_FACTOR: 10,
           STEP_FACTOR: 1100,
           heading: Math.PI / 2,
