@@ -21,10 +21,10 @@ gallery_images:
 
 ## Who am I?
 
-My name is Shrish Maiti, and I am the author of this page! I live in a family of five, with a dad, mom, sister, and grandma. Both of my parents are Indian, but I have been born and raised in San Diego, California.
+My name is Shrish Maiti, and I am the author of this page! I live in a family of five, with a dad, mom, sister, and grandma. Both of my parents are Indian, but I have been born and raised in San Diego, California. Below are the state flags Me and/or my family have visited.
 
 <comment>
-Flags are made using Wikipedia images
+Flags of the states below are made using Wikipedia images
 </comment>
 
 <!-- The OCS grid grammar styles the container; JavaScript uses its id to add locations. -->
@@ -39,7 +39,14 @@ Flags are made using Wikipedia images
     // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
-        {"flag": "0/01/Flag_of_California.svg", "greeting": "Lived here for my entire life.", "description": "California - Forever"}
+      {"flag": "0/01/Flag_of_California.svg", "greeting": "Lived here for my entire life.", "description": "California - Residence"},
+      {"flag": "f/f1/Flag_of_Nevada.svg", "greeting": "Visited Las Vegas in the summer of 2023", "description": "Nevada - Visited"},
+      {"flag": "f/f2/Flag_of_Massachusetts.svg", "greeting": "Toured Harvard. This and all following flags were during my school's East Coast trip.", "description": "Massachusetts - Visited"},
+      {"flag": "0/03/Flag_of_Washington,_D.C.svg", "greeting": "Saw the White House and other government landmarks.", "description": "Washington, D.C. - Visited"},
+      {"flag": "4/47/Flag_of_Virginia.svg", "greeting": "Briefly driven through during my school's East Coast trip.", "description": "Virginia - Visited"},
+      {"flag": "1/1a/Flag_of_New_York.svg", "greeting": "Ate delicious food like New York Pizza.", "description": "New York - Visited"},
+      {"flag": "f/f7/Flag_of_Pennsylvania.svg", "greeting": "Saw the grave of Benjamin Franklin.", "description": "Pennsylvania - Visited"},
+      {"flag": "9/92/Flag_of_New_Jersey.svg", "greeting": "Nothing extraordinary, but cool locations to see.", "description": "New Jersey - Visited"}
     ];
 
     // 3a. The OCS card grid adjusts its columns to the available space.
