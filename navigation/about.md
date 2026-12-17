@@ -21,7 +21,7 @@ gallery_images:
 
 ## Who am I?
 
-My name is Shrish Maiti, and I am the author of this page! I live in a family of five, with a dad, mom, sister, and grandma. Both of my parents are Indian, but I have been born and raised in San Diego, California. Below are the state flags Me and/or my family have visited.
+My name is Shrish Maiti, and I am the author of this page! I live in a family of five, with a dad, mom, sister, and grandma. Both of my parents are Indian, but I have been born and raised in San Diego, California. Below are the state flags me and/or my family have visited.
 
 <comment>
 Flags of the states below are made using Wikipedia images
